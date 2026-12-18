@@ -1,0 +1,137 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="AdminDataSetxsd" targetNamespace="http://tempuri.org/AdminDataSetxsd.xsd" xmlns:mstns="http://tempuri.org/AdminDataSetxsd.xsd" xmlns="http://tempuri.org/AdminDataSetxsd.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="2" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="Web.config" AppSettingsPropertyName="TicaretUygulamasıDBConnectionString4" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="TicaretUygulamasıDBConnectionString4 (Web.config)" ParameterPrefix="@" PropertyReference="AppConfig.System.Configuration.ConfigurationManager.0.ConnectionStrings.TicaretUygulamasıDBConnectionString4.ConnectionString" Provider="System.Data.SqlClient" />
+          <Connection AppSettingsObjectName="Web.config" AppSettingsPropertyName="TicaretUygulamasıDBConnectionString5" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="TicaretUygulamasıDBConnectionString5 (Web.config)" ParameterPrefix="@" PropertyReference="AppConfig.System.Configuration.ConfigurationManager.0.ConnectionStrings.TicaretUygulamasıDBConnectionString5.ConnectionString" Provider="System.Data.SqlClient" />
+          <Connection AppSettingsObjectName="Web.config" AppSettingsPropertyName="TicaretUygulamasıDBConnectionString6" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="TicaretUygulamasıDBConnectionString6 (Web.config)" ParameterPrefix="@" PropertyReference="AppConfig.System.Configuration.ConfigurationManager.0.ConnectionStrings.TicaretUygulamasıDBConnectionString6.ConnectionString" Provider="System.Data.SqlClient" />
+        </Connections>
+        <Tables>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="AdminFişTableAdapter" GeneratorDataComponentClassName="AdminFişTableAdapter" Name="AdminFiş" UserDataComponentName="AdminFişTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="TicaretUygulamasıDBConnectionString4 (Web.config)" DbObjectName="TicaretUygulamasıDB.dbo.AdminFiş" DbObjectType="View" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="false" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>SELECT ÜrünID, ÜrünAdı, Fiyat, FişID, Adres, Toplam, Tarih, Adet FROM dbo.AdminFiş</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="ÜrünID" DataSetColumn="ÜrünID" />
+              <Mapping SourceColumn="ÜrünAdı" DataSetColumn="ÜrünAdı" />
+              <Mapping SourceColumn="Fiyat" DataSetColumn="Fiyat" />
+              <Mapping SourceColumn="FişID" DataSetColumn="FişID" />
+              <Mapping SourceColumn="Adres" DataSetColumn="Adres" />
+              <Mapping SourceColumn="Toplam" DataSetColumn="Toplam" />
+              <Mapping SourceColumn="Tarih" DataSetColumn="Tarih" />
+              <Mapping SourceColumn="Adet" DataSetColumn="Adet" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="Admin Ürün1TableAdapter" GeneratorDataComponentClassName="Admin_Ürün1TableAdapter" Name="Admin Ürün1" UserDataComponentName="Admin Ürün1TableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="TicaretUygulamasıDBConnectionString6 (Web.config)" DbObjectName="TicaretUygulamasıDB.dbo.[Admin Ürün]" DbObjectType="View" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="false" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>SELECT ÜrünID, ÜrünAdı, ÜrünFoto, ÜrünAçıklaması, ÜrünFiyatı, ÜrünKontrol, KategoriAdı FROM dbo.[Admin Ürün]</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="ÜrünID" DataSetColumn="ÜrünID" />
+              <Mapping SourceColumn="ÜrünAdı" DataSetColumn="ÜrünAdı" />
+              <Mapping SourceColumn="ÜrünFoto" DataSetColumn="ÜrünFoto" />
+              <Mapping SourceColumn="ÜrünAçıklaması" DataSetColumn="ÜrünAçıklaması" />
+              <Mapping SourceColumn="ÜrünFiyatı" DataSetColumn="ÜrünFiyatı" />
+              <Mapping SourceColumn="ÜrünKontrol" DataSetColumn="ÜrünKontrol" />
+              <Mapping SourceColumn="KategoriAdı" DataSetColumn="KategoriAdı" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+        </Tables>
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="AdminDataSetxsd" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_UserDSName="AdminDataSetxsd" msprop:Generator_DataSetName="AdminDataSetxsd">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="AdminFiş" msprop:Generator_RowEvHandlerName="AdminFişRowChangeEventHandler" msprop:Generator_RowDeletedName="AdminFişRowDeleted" msprop:Generator_RowDeletingName="AdminFişRowDeleting" msprop:Generator_RowEvArgName="AdminFişRowChangeEvent" msprop:Generator_TablePropName="AdminFiş" msprop:Generator_RowChangedName="AdminFişRowChanged" msprop:Generator_RowChangingName="AdminFişRowChanging" msprop:Generator_TableClassName="AdminFişDataTable" msprop:Generator_RowClassName="AdminFişRow" msprop:Generator_TableVarName="tableAdminFiş" msprop:Generator_UserTableName="AdminFiş">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="ÜrünID" msprop:Generator_ColumnPropNameInRow="ÜrünID" msprop:Generator_ColumnPropNameInTable="ÜrünIDColumn" msprop:Generator_ColumnVarNameInTable="columnÜrünID" msprop:Generator_UserColumnName="ÜrünID" type="xs:int" />
+              <xs:element name="ÜrünAdı" msprop:Generator_ColumnPropNameInRow="ÜrünAdı" msprop:Generator_ColumnPropNameInTable="ÜrünAdıColumn" msprop:Generator_ColumnVarNameInTable="columnÜrünAdı" msprop:Generator_UserColumnName="ÜrünAdı">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="200" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Fiyat" msprop:Generator_ColumnPropNameInRow="Fiyat" msprop:Generator_ColumnPropNameInTable="FiyatColumn" msprop:Generator_ColumnVarNameInTable="columnFiyat" msprop:Generator_UserColumnName="Fiyat" type="xs:decimal" />
+              <xs:element name="FişID" msprop:Generator_ColumnPropNameInRow="FişID" msprop:Generator_ColumnPropNameInTable="FişIDColumn" msprop:Generator_ColumnVarNameInTable="columnFişID" msprop:Generator_UserColumnName="FişID" type="xs:int" />
+              <xs:element name="Adres" msprop:Generator_ColumnPropNameInRow="Adres" msprop:Generator_ColumnPropNameInTable="AdresColumn" msprop:Generator_ColumnVarNameInTable="columnAdres" msprop:Generator_UserColumnName="Adres">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="500" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Toplam" msprop:Generator_ColumnPropNameInRow="Toplam" msprop:Generator_ColumnPropNameInTable="ToplamColumn" msprop:Generator_ColumnVarNameInTable="columnToplam" msprop:Generator_UserColumnName="Toplam" type="xs:decimal" />
+              <xs:element name="Tarih" msprop:Generator_ColumnPropNameInRow="Tarih" msprop:Generator_ColumnPropNameInTable="TarihColumn" msprop:Generator_ColumnVarNameInTable="columnTarih" msprop:Generator_UserColumnName="Tarih" type="xs:dateTime" />
+              <xs:element name="Adet" msprop:Generator_ColumnPropNameInRow="Adet" msprop:Generator_ColumnPropNameInTable="AdetColumn" msprop:Generator_ColumnVarNameInTable="columnAdet" msprop:Generator_UserColumnName="Adet" type="xs:int" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Admin_x0020_Ürün1" msprop:Generator_RowEvHandlerName="Admin_Ürün1RowChangeEventHandler" msprop:Generator_RowDeletedName="Admin_Ürün1RowDeleted" msprop:Generator_RowDeletingName="Admin_Ürün1RowDeleting" msprop:Generator_RowEvArgName="Admin_Ürün1RowChangeEvent" msprop:Generator_TablePropName="Admin_Ürün1" msprop:Generator_RowChangedName="Admin_Ürün1RowChanged" msprop:Generator_RowChangingName="Admin_Ürün1RowChanging" msprop:Generator_TableClassName="Admin_Ürün1DataTable" msprop:Generator_RowClassName="Admin_Ürün1Row" msprop:Generator_TableVarName="tableAdmin_Ürün1" msprop:Generator_UserTableName="Admin Ürün1">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="ÜrünID" msprop:Generator_ColumnPropNameInRow="ÜrünID" msprop:Generator_ColumnPropNameInTable="ÜrünIDColumn" msprop:Generator_ColumnVarNameInTable="columnÜrünID" msprop:Generator_UserColumnName="ÜrünID" type="xs:int" />
+              <xs:element name="ÜrünAdı" msprop:Generator_ColumnPropNameInRow="ÜrünAdı" msprop:Generator_ColumnPropNameInTable="ÜrünAdıColumn" msprop:Generator_ColumnVarNameInTable="columnÜrünAdı" msprop:Generator_UserColumnName="ÜrünAdı">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="ÜrünFoto" msprop:Generator_ColumnPropNameInRow="ÜrünFoto" msprop:Generator_ColumnPropNameInTable="ÜrünFotoColumn" msprop:Generator_ColumnVarNameInTable="columnÜrünFoto" msprop:Generator_UserColumnName="ÜrünFoto" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="ÜrünAçıklaması" msprop:Generator_ColumnPropNameInRow="ÜrünAçıklaması" msprop:Generator_ColumnPropNameInTable="ÜrünAçıklamasıColumn" msprop:Generator_ColumnVarNameInTable="columnÜrünAçıklaması" msprop:Generator_UserColumnName="ÜrünAçıklaması" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="ÜrünFiyatı" msprop:Generator_ColumnPropNameInRow="ÜrünFiyatı" msprop:Generator_ColumnPropNameInTable="ÜrünFiyatıColumn" msprop:Generator_ColumnVarNameInTable="columnÜrünFiyatı" msprop:Generator_UserColumnName="ÜrünFiyatı">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="ÜrünKontrol" msprop:Generator_ColumnPropNameInRow="ÜrünKontrol" msprop:Generator_ColumnPropNameInTable="ÜrünKontrolColumn" msprop:Generator_ColumnVarNameInTable="columnÜrünKontrol" msprop:Generator_UserColumnName="ÜrünKontrol" type="xs:boolean" />
+              <xs:element name="KategoriAdı" msprop:Generator_ColumnPropNameInRow="KategoriAdı" msprop:Generator_ColumnPropNameInTable="KategoriAdıColumn" msprop:Generator_ColumnVarNameInTable="columnKategoriAdı" msprop:Generator_UserColumnName="KategoriAdı">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
